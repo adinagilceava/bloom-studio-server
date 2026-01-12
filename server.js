@@ -1,7 +1,8 @@
+require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
-const stripe = require('stripe')('sk_test_51SmtcWCwAWMlKmTqc7h7GohQSxJmgB0cffDmUyNC07vI1atPzrIoalDla1BWHqGPalySFqfYbOoz4afvtEQGZQka008sA0iUYy'); // Înlocuiește cu cheia ta secretă
 
+const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
 const app = express();
 
 // Middleware
